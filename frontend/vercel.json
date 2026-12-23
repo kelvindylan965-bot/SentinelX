@@ -1,3 +1,4 @@
+
 {
   "rewrites": [
     {
@@ -21,6 +22,10 @@
       "destination": "https://sentinelx-backend-kelvin.onrender.com/api/analytics/"
     },
     {
+      "source": "/api/alerts/:id/",
+      "destination": "https://sentinelx-backend-kelvin.onrender.com/api/alerts/:id/"
+    },
+    {
       "source": "/api/alerts/",
       "destination": "https://sentinelx-backend-kelvin.onrender.com/api/alerts/"
     },
@@ -34,3 +39,4 @@
     }
   ]
 }
+
