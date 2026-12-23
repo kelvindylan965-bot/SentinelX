@@ -17,6 +17,18 @@
       "destination": "https://sentinelx-backend-kelvin.onrender.com/api/auth/logout/"
     },
     {
+      "source": "/api/analytics/",
+      "destination": "https://sentinelx-backend-kelvin.onrender.com/api/analytics/"
+    },
+    {
+      "source": "/api/alerts/",
+      "destination": "https://sentinelx-backend-kelvin.onrender.com/api/alerts/"
+    },
+    {
+      "source": "/api/events/",
+      "destination": "https://sentinelx-backend-kelvin.onrender.com/api/events/"
+    },
+    {
       "source": "/api/:path*",
       "destination": "https://sentinelx-backend-kelvin.onrender.com/api/:path*"
     }
