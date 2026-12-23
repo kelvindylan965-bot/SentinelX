@@ -1,8 +1,13 @@
+
 {
   "rewrites": [
     {
       "source": "/api/csrf-token/",
       "destination": "https://sentinelx-backend-kelvin.onrender.com/api/csrf-token/"
+    },
+    {
+      "source": "/api/auth/login/",
+      "destination": "https://sentinelx-backend-kelvin.onrender.com/api/auth/login/"
     },
     {
       "source": "/api/:path*",
